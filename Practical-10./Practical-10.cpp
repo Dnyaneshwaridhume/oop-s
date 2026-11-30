@@ -2,28 +2,20 @@
 using namespace std;
 // Function Template
 template <typename T>
-void mySwap(T &a, T &b)
+T myMax(T x, T y)
 {
- T temp = a;
- a = b;
- b = temp;
+return (x > y) ? x : y;
 }
 int main()
 {
- // Swapping Employee IDs
- int emp1 = 101, emp2 = 102;
- mySwap(emp1, emp2);
- cout << "Employee IDs after swap: "
- << emp1 << " " << emp2 << endl;
- // Swapping Room Numbers
- int room1 = 201, room2 = 205;
- mySwap(room1, room2);
- cout << "Room Numbers after swap: "
- << room1 << " " << room2 << endl;
- // Swapping Task Priorities
- float p1 = 1.5, p2 = 2.5;
- mySwap(p1, p2);
- cout << "Task Priorities after swap: "
- << p1 << " " << p2 << endl;
- return 0;
+// Comparing student marks
+cout << "Higher Marks: "
+<< myMax<int>(75, 90) << endl;
+// Comparing product prices
+cout << "Higher Price: "
+<< myMax<double>(499.50, 699.75) << endl;
+// Comparing sensor readings
+cout << "Higher Sensor Reading: "
+<< myMax<float>(25.5f, 30.8f) << endl;
+return 0;
 }
